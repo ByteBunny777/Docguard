@@ -1,4 +1,4 @@
-# docguard
+# Docguard
 
 A concurrent Go CLI that scans documents for content that's **invisible or
 meaningless to a human reader but fully "readable" by an LLM** — the kind
