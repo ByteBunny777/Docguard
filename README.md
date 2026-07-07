@@ -1,4 +1,9 @@
-# Docguard
+# docguard
+
+[![Go Reference](https://pkg.go.dev/badge/github.com/yourname/docguard.svg)](https://pkg.go.dev/github.com/yourname/docguard)
+[![Go Report Card](https://goreportcard.com/badge/github.com/yourname/docguard)](https://goreportcard.com/report/github.com/yourname/docguard)
+[![Go Version](https://img.shields.io/badge/go-1.22%2B-00ADD8?logo=go)](https://go.dev)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](#license)
 
 A concurrent Go CLI that scans documents for content that's **invisible or
 meaningless to a human reader but fully "readable" by an LLM** — the kind
