@@ -1,4 +1,4 @@
-# docguard
+# Docguard
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/yourname/docguard.svg)](https://pkg.go.dev/github.com/yourname/docguard)
 [![Go Report Card](https://goreportcard.com/badge/github.com/yourname/docguard)](https://goreportcard.com/report/github.com/yourname/docguard)
