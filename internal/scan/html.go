@@ -14,7 +14,7 @@ import (
 var (
 	hiddenStyleRe = regexp.MustCompile(`(?i)style\s*=\s*["'][^"']*(display\s*:\s*none|visibility\s*:\s*hidden|opacity\s*:\s*0(\.0+)?\b|font-size\s*:\s*0(px)?\b)[^"']*["']`)
 	htmlCommentRe = regexp.MustCompile(`(?s)<!--(.*?)-->`)
-	hiddenAttrRe  = regexp.MustCompile(`(?i)\bhidden\b\s*=?`)
+	hiddenAttrRe  = regexp.MustCompile(`(?i)<[a-z][a-z0-9-]*\b[^>]*\bhidden\b[^>]*>`)
 )
 
 // suspiciousCommentHints flags an HTML comment as worth reporting if it
