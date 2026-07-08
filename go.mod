@@ -1,3 +1,3 @@
-module github.com/stell2026/docguard
+module github.com/ByteBunny777/docguard
 
 go 1.22.2
